@@ -10,7 +10,7 @@ import os
 JOKE = (
     "I watered the office fern once as a joke, and now it has a watering "
     "schedule, a line in my job description, and its own desk by the "
-    "window, while I am still waiting for mine."
+    "window, while I am still begging for mine."
 )
 
 
